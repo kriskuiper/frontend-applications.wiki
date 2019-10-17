@@ -1,4 +1,4 @@
 1. [Home]()
-2. [chapter 2]()
-3. [chapter 3]()
-4. [Chapter 4]()
+2. [Table of contents]()
+3. [Choosing a framework]()
+4. [Query the api]()
