@@ -33,6 +33,8 @@ Issues closed this day:
 * [Write queries for all objects under theme x](https://github.com/kriskuiper/frontend-applications/issues/9)
 
 ## Day 5 (Friday October 18th)
+This day I had a weekly conversation with the teachers about my progress. Also I had some thoughts about how to manage the state of my application. I decided to go with a state management library: Redux. This way I can manage the state of my application centrally and call and set the state from anywhere in my application.
 
+> There were no issues closed this day, just WIP
 
 ## Day 6 (Wednesday October 23rd)
