@@ -38,3 +38,21 @@ This day I had a weekly conversation with the teachers about my progress. Also I
 > There were no issues closed this day, just WIP
 
 ## Day 6 (Wednesday October 23rd)
+On this free day in my vacation I worked on finishing the state management all together and getting the flows of my application right using Redux as state manager. I started with configuring the right actions and reducers. Therefore I had to refactor some code to make it simpler, my first implementation was layed out way to complex. 
+
+When I had all the state management in place I worked on implementing pagination, since getting 100.000 results in one call would take a lot of time I decided that it would be better to load about 24 results at first and when the user clicks on 'load more' the next 24 results should be loaded and appended to the first 24. This improves the percieved performance.
+
+Also I made it able to give your expo a name, add results to the expo and save the expo in the users' expo's which are shown on the expos page. <= There is still a bug here though, going to fix that on Monday.
+
+Using `preact-redux` was a bit of a pain when working with pagination. Seems like [there's a bug in v2.1.0]() which I was using. I discovered that `mapStateToProps` was only called on instatiation of a component, and not after updating state. So at first it looked like my pagination failed to update the component. After I reverted back to v2.0.3 as described in [this issue]() and everything worked.
+
+Issues closed this day:
+* [Add pagination]()
+* [Read and write expos to local storage]()
+
+## Day 7 (Monday October 28th)
+
+
+Issues closed this day:
+* [Sketch some workable designs]()
+* [Can't delete results from currentExpo after one is sent to storage]()
