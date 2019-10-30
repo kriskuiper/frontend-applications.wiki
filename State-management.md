@@ -5,6 +5,7 @@ I struggled with understanding how the routing works. Especially if we talk stat
 
 Then I thought I could do it by letting `app.js` manage all data, that would also be a bit ugly because I constantly have to emit events or something to app and then do something with it there. I decided I want to manage my state centrally to in the end improve the simplicity and ease of maintenance of my application.
 
+## Using a state management library
 So I chose to use a state management library, more specifically Redux, to manage all the state. Using a state library meant I had to pull it in from npm, set up a 'store' folder with actions that can be dispatched, a store where all state is contained and 'reducers' that handle off actions.
 
 This way I can alter the state from every component without having to pass props around and can use state items in every page or component that I need it. While setting up the Redux store was more overhead in the beginning I benefit from it on the long run because it improves the simplicity of my application overall.
