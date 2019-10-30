@@ -1,7 +1,7 @@
 Here you can see an overview of my process from day to day.
 
 ## Day 1 (Monday October 14th)
-Had to work, I did some research on different JavaScript frameworks in the evening and found out that I wanted to do something with Preact, mainly because of its resemblance of React and the very small bundle size (yeah, I care about performance a lot you know...)
+Had to work, I did some research on different JavaScript frameworks in the evening and found out that I wanted to do something with Preact, mainly because of its resemblance of React and the very small bundle size (yeah, I care about performance a lot you know...). [Want to know my opinion about Preact?]()
 
 Issues closed this day:
 * [Find a suitable framework to work with](https://github.com/kriskuiper/frontend-applications/issues/1)
@@ -56,3 +56,75 @@ Issues closed this day:
 Issues closed this day:
 * [Sketch some workable designs]()
 * [Can't delete results from currentExpo after one is sent to storage]()
+
+## Day 8 (Tuesday October 29th)
+The first thing to fix today was to figure out why async / await was not working when running `npm run build`. All I had to do to make it work was installing a Preact package: `preact-cli-plugin-async` and import and call it in `preact.config.js`. After I did that another error arised: `cannot read property 'window' of undefined`. Since the build process was running in a Node environment and I had no access to the `window` object when calling `window.localStorage`, therefore I had to check if window exists, when it didn't the `storage` variable would be set to an empty string.
+
+In the afternoon I figured out I had to do something about the persistance of the results. When the user refreshed the results page, the results would go away since JavaScript had to run again so the empty state would show up.
+
+Therefore I decided to dump the results in `sessionStorage`. Why not `localStorage` you ask? You can read all about it [here]()
+
+Issues closed this day:
+* [Dump results in sessionStorage]()
+* [Async await not working with deploy]()
+
+## Day 9 (Wednesday October 30th)
+Today was the day of refactoring and bugfixing. The first thing I fixed was that the save expo button was not giving any feedback to the user that it successfully saved the expos in localStorage. After that I refactored a bunch of things. There were a lot of conditional renders in my templates which maked my templates very bloated with extensive JavaScript. I therefore decided to abstract them into render... functions and use that in the template:
+
+```jsx
+/* Before */
+class MyClass extends Component {
+    // ...
+    render({ results }) {
+        return (
+            <div>
+                <p>Hello world</p>
+                {results
+                    ? results.map(result => {
+                        <Component result={result} />
+                    })
+                    : ''
+                }
+            </div>
+        )
+    }
+}
+
+/* After */
+class MyClass extends Component {
+    renderComponents = () => {
+        const { results } = this.props
+
+        return (
+            results
+                ? results.map(result => {
+                    <Component result={result} />
+                })
+                : ''
+        )
+    }
+
+    render() {
+        return (
+            <div>
+                <p>Hello world</p>
+                {renderResults()}
+            </div>
+        )
+    }
+}
+```
+
+Also I care about consistency in my code so I decided to make sure all imports in every file have the same order:
+1. Imports from npm packages
+2. Helpers from `/lib`
+3. Store actions
+4. Other imports like `choices.js` in the `Home` component
+5. Components like `Header`
+
+Moreover I don't want to render components when they not yet have to be rendered. Therefore I made the Results of an expo only render when the `details` was open. This way I only rendered the results into the DOM when the user wants to see them. This keeps, it may be by a small bit, the performance of my application on point.
+
+Issues closed this day:
+* [Refactor rendering components conditionally]()
+* [Refactor things]()
+* [Add to expos feedback]()

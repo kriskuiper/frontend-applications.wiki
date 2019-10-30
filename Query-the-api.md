@@ -3,11 +3,9 @@ I like to work 'logic first'. That means that I get the data out of the db first
 ## Definitions for getting data out of the database
 To implement this workflow I first had to get the data out of the database. I decided on six different queries, based on the choices the user can make. Therefore I defined textual definitions:
 1. Get all 'kleding';
-2. Get all objects related to 'Religie en ritueel' in African culture
+2. Get all objects related to 'Cultuur' in African and Iranian culture
 3. Get all 'wapens'
 4. Get all 'sieraden'
-5. Get all 
-6. Get all objects related to 'ontspanning, sport en spel' from 'Azië'
 
 ## Queries to the database
 ### Get all objects related to 'Kleding'
