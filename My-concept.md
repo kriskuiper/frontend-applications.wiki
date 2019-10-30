@@ -1,5 +1,5 @@
 ## The concept
-TODO: [find a cool name] is a web app that lets users create their own collections based on four different themes. They can explore the data of the theme and explore their own collections. In the future it should be possible to share your collection on social media or something. This results in more exposure for the NMVW.
+NVMW Expos is a web app that lets users create their own collections based on four different themes. They can explore the data of the theme and explore their own collections. In the future it should be possible to share your collection on social media or something. This results in more exposure for the NMVW.
 
 ## Features
 Of course the app needs some features to even exist. Below you can see which features the app has and how they're prioritized (using MoSCoW):

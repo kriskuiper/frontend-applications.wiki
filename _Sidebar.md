@@ -5,4 +5,4 @@
 3. [Query the api](https://github.com/kriskuiper/frontend-applications/wiki/Query-the-api)
 4. [My concept](https://github.com/kriskuiper/frontend-applications/wiki/My-concept)
 5. [State management](https://github.com/kriskuiper/frontend-applications/wiki/State-management)
-6. [Logboek]()
+6. [Project Log](https://github.com/kriskuiper/frontend-applications/wiki/Project-log)
