@@ -51,7 +51,7 @@ Issues closed this day:
 * [Read and write expos to local storage]()
 
 ## Day 7 (Monday October 28th)
-
+The first thing to do this day was to fix the bug that the state of a result being in the current expo was not in sync with the state of the current expo. My solution for this was to handle currentExpo via the store. If I handle my current expo results via the store I can look into the store if a certain result is in it, if so, the delete button can be shown. This day I also sketched some simple designs that I can work with.
 
 Issues closed this day:
 * [Sketch some workable designs]()
