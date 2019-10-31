@@ -1,4 +1,7 @@
-Since I am part of the 'wild west' group I had to come up with a framework myself. So I decided to do some research. At first I defined some criteria on which the frameworks should do good, they were: x x and x.
+Since I am part of the 'wild west' group I had to come up with a framework myself. So I decided to do some research. At first I defined some criteria on which the frameworks should do good, as follows:
+1. The framework needs to have a small bundle size, preferably < 10KB gzipped from the start
+2. State management of the framework shouldn't be a hassle
+3. Performance of a live application should be 💯
 
 ## Stencil JS ⛔️
 Stencil is a compiler for web components. This means that's not really a framework and also not intended to use it like it is a framework. Although it would be a nice challenge to use Stencil as a framework I decided not to do that in the coming weeks, maybe some other time.
