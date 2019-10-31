@@ -63,3 +63,8 @@ class MyClass extends Component {
 ```
 
 This makes my code look simpler in a way that it's a bit more readable, although there is some magic happening which you don't know if you're not into Preact.
+
+## Reflection on using Preact
+I found using Preact very intiutive, for almost every problem I could refer to the React docs since it's practically the same syntax. Although using it was very intiutive I am a bit disappointed by the Preact community. Libraries are mostly built by one person and one person only. Issues therefore don't get fixed very often (hence I had to revert back to v2.0.3 of `preact-redux`) and some things, like using class components in v8.x look a bit outdated.
+
+The core framework is very easy to use and get's updated pretty frequently. However, as stated earlier, the libraries like `preact-redux` and `preact-router` look a bit unstable at times. I therefore wouldn't use Preact for a really big production app. However, if your project is small and you need to get something up and running and care about runtime performance Preact would be the way to go for me.
